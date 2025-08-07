@@ -1,5 +1,6 @@
 .env
 venv
 flask_session
-.db
+*.db
 __pycache__
+instance
