@@ -1,6 +1,6 @@
 .env
-venv
-flask_session
+venv/
+flask_session/
 *.db
-__pycache__
-instance
+__pycache__/
+instance/
